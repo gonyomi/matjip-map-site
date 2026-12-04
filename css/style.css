@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #333;
+  background-color: #fff0e0;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #eee;
+}
+
+.site-header .logo {
+  width: 40px;
+  height: 40px;
+}
+
+main {
+  padding: 24px;
+}
